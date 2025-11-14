@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ticket price</title>
+</head>
+<body>
+    <p id="demo"></p>
+
+    <script>
+        let age = parseInt(prompt("Enter your age:"));
+        let gender = prompt("Enter your gender (Male/Female):");
+
+        let ticketprice;
+
+        if(age<12){
+            ticketprice =60;
+        } else if (age>=12&& age <60){
+            if (gender ==="female"){
+             ticketprice=80;
+
+            }else{
+                ticketprice=100;
+            }
+            }else{
+                ticketprice=80;
+            
+        }
+        document.getElementById("demo").innerHTML=("your ticket price is:"+ticketprice +"taka");
+    </script>
+</body>
+</html>
